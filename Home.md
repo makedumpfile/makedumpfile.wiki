@@ -1,0 +1,20 @@
+# makedumpfile
+
+The makedumpfile can make a Linux crash dump small.
+
+## Features
+
+- Exclude unnecessary pages for crash analysis
+- Compress dump data with zlib, lzo or snappy
+- Multi-thread processing
+
+## Bugs
+
+If you find a bug, please search the archives of kexec mailing list for similar problems first.
+- kexec Archives (http://lists.infradead.org/pipermail/kexec/)
+
+If you report a bug, we would prefer you to report it to the kexec mailing list below rather than submit a GitHub issue or pull request, because the mailing list has a lot of contributors to makedumpfile.
+- kexec mailing list &lt;kexec@lists.infradead.org&gt;
+
+You can subscribe the list here.
+- kexec Info Page (http://lists.infradead.org/mailman/listinfo/kexec)
