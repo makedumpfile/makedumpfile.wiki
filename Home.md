@@ -8,7 +8,9 @@ The makedumpfile can make a Linux crash dump small.
 - Compress dump data with zlib, lzo or snappy
 - Multi-thread processing
 
-## Bugs
+## Bugs / Patches
+
+**CAUTION: Sorry, but currently we do not accept Pull Requests via GitHub, we accept patches posted to the kexcc mailing list.**
 
 If you find a bug, please search the archives of kexec mailing list for similar problems first.
 - kexec Archives (http://lists.infradead.org/pipermail/kexec/)
