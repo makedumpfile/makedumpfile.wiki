@@ -1,16 +1,16 @@
 # makedumpfile
 
-The makedumpfile can make a Linux crash dump small.
+The makedumpfile can make a Linux crash dump smaller.
 
 ## Features
 
 - Exclude unnecessary pages for crash analysis
-- Compress dump data with zlib, lzo or snappy
+- Compress dump data with zlib, lzo, snappy, or zstd
 - Multi-thread processing
 
 ## Bugs / Patches
 
-**CAUTION: Sorry, but currently we do not accept Pull Requests via GitHub, we accept patches posted to the kexcc mailing list.**
+**CAUTION: Sorry, but currently we do not accept Pull Requests via GitHub, we accept patches posted to the kexec mailing list.**
 
 If you find a bug, please search the archives of kexec mailing list for similar problems first.
 - kexec Archives (http://lists.infradead.org/pipermail/kexec/)
