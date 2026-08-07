@@ -20,3 +20,12 @@ If you report a bug, we would prefer you to report it to the kexec mailing list 
 
 You can subscribe to the list here.
 - kexec Info Page (http://lists.infradead.org/mailman/listinfo/kexec)
+
+## Extensions
+
+- Extension Name
+  - Author Name
+  - Link
+  - Description
+
+
