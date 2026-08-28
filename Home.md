@@ -29,12 +29,13 @@ The available extensions are listed below.
 
 - amdgpu_filter
   - Author: Tao Liu (ltao@redhat.com)
-  - Link: TBD
-  - Description: TBD
+  - Link: https://github.com/liutgnu/mkdf-extension-amdgpu-mm-filtering
+  - Description: Filters out mm pages occupied by AMDGPU during kdump,
+    since AMDGPU mm pages are useless for analyze kernel panic issues.
 
 - elfheader
   - Author: Stephen Brennan (stephen.s.brennan@oracle.com)
-  - Link: TBD
+  - Link: (Temporary) https://lore.kernel.org/kexec/20260820233116.3105747-10-stephen.s.brennan@oracle.com/
   - Description: Includes the first page of any ELF file in the page cache
     which is mapped to userspace. This inspired by bit 4 of
     coredump_filter (see core(5)) for userspace core dumps. By including
@@ -44,7 +45,7 @@ The available extensions are listed below.
 
 - userstack
   - Author: Stephen Brennan (stephen.s.brennan@oracle.com)
-  - Link: TBD
+  - Link: (Temporary) https://lore.kernel.org/kexec/20260820233116.3105747-9-stephen.s.brennan@oracle.com/
   - Description: Attempts to include the memory pages for each userspace
     thread's stack. This can make it possible to unwind userspace process
     stacks using a vmcore, for example with drgn's contrib/pstack.py script.
