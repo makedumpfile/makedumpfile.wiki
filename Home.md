@@ -35,7 +35,7 @@ The available extensions are listed below.
 
 - elfheader
   - Author: Stephen Brennan (stephen.s.brennan@oracle.com)
-  - Link: (Temporary) https://lore.kernel.org/kexec/20260820233116.3105747-10-stephen.s.brennan@oracle.com/
+  - Link: https://github.com/oracle-samples/makedumpfile-extensions
   - Description: Includes the first page of any ELF file in the page cache
     which is mapped to userspace. This inspired by bit 4 of
     coredump_filter (see core(5)) for userspace core dumps. By including
@@ -45,7 +45,7 @@ The available extensions are listed below.
 
 - userstack
   - Author: Stephen Brennan (stephen.s.brennan@oracle.com)
-  - Link: (Temporary) https://lore.kernel.org/kexec/20260820233116.3105747-9-stephen.s.brennan@oracle.com/
+  - Link: https://github.com/oracle-samples/makedumpfile-extensions
   - Description: Attempts to include the memory pages for each userspace
     thread's stack. This can make it possible to unwind userspace process
     stacks using a vmcore, for example with drgn's contrib/pstack.py script.
